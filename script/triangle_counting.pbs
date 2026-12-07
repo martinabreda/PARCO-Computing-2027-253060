@@ -1,0 +1,31 @@
+#!/bin/bash
+
+# Job name
+#PBS -N counting_triangles
+
+# Output files
+#PBS -o ../results/counting_triangles.o
+#PBS -e ../results/counting_triangles.e
+
+# Queue name
+#PBS -q shortCPUQ
+
+# Set the maximum wall time
+#PBS -l walltime=6:00:00
+
+# Number of nodes, cpus, mpi processors and amount of memory
+#PBS -l select=1:ncpus=64:mem=32gb
+#PBS -l place=scatter
+
+# Stop execution if a command fails
+set -e
+
+#load compiler
+module load GCC/13.2.0
+# Move to the directory from which the job was submitted
+cd "$PBS_O_WORKDIR"
+
+lscpu | grep -E "Model name|Socket|Core|NUMA node\(s\)" > ../results/cpu_info.txt
+# Execute benchmark
+bash ./benchmark.sh
+

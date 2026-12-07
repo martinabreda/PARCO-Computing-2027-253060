@@ -1,0 +1,2774 @@
+Running: ../datasets/Amazon0601_converted.txt | Threads: 1 | Schedule: static
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15333 s | p90: 0.15367 s
+Seq Bin     : 0.27834 s | p90: 0.27871 s
+Par Merge   : 0.13372 s | p90: 0.13421 s | Speedup (vs SeqMerge): 1.15x
+Par Bin     : 0.26612 s | p90: 0.26642 s | Speedup (vs SeqBin)  : 1.05x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 2 | Schedule: static
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15293 s | p90: 0.15315 s
+Seq Bin     : 0.27792 s | p90: 0.27812 s
+Par Merge   : 0.11976 s | p90: 0.12002 s | Speedup (vs SeqMerge): 1.28x
+Par Bin     : 0.24159 s | p90: 0.24186 s | Speedup (vs SeqBin)  : 1.15x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 4 | Schedule: static
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15435 s | p90: 0.15503 s
+Seq Bin     : 0.27932 s | p90: 0.27959 s
+Par Merge   : 0.09855 s | p90: 0.09936 s | Speedup (vs SeqMerge): 1.57x
+Par Bin     : 0.20182 s | p90: 0.20192 s | Speedup (vs SeqBin)  : 1.38x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 8 | Schedule: static
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15483 s | p90: 0.15521 s
+Seq Bin     : 0.27945 s | p90: 0.27964 s
+Par Merge   : 0.07408 s | p90: 0.07446 s | Speedup (vs SeqMerge): 2.09x
+Par Bin     : 0.15443 s | p90: 0.15490 s | Speedup (vs SeqBin)  : 1.81x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 16 | Schedule: static
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15575 s | p90: 0.15592 s
+Seq Bin     : 0.27888 s | p90: 0.27898 s
+Par Merge   : 0.05489 s | p90: 0.05522 s | Speedup (vs SeqMerge): 2.84x
+Par Bin     : 0.11564 s | p90: 0.11631 s | Speedup (vs SeqBin)  : 2.41x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 32 | Schedule: static
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15614 s | p90: 0.15628 s
+Seq Bin     : 0.27876 s | p90: 0.27900 s
+Par Merge   : 0.03945 s | p90: 0.03989 s | Speedup (vs SeqMerge): 3.96x
+Par Bin     : 0.08422 s | p90: 0.08428 s | Speedup (vs SeqBin)  : 3.31x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 64 | Schedule: static
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15530 s | p90: 0.15533 s
+Seq Bin     : 0.27741 s | p90: 0.27760 s
+Par Merge   : 0.02844 s | p90: 0.02877 s | Speedup (vs SeqMerge): 5.46x
+Par Bin     : 0.06099 s | p90: 0.06105 s | Speedup (vs SeqBin)  : 4.55x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 1 | Schedule: dynamic,1
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15303 s | p90: 0.15319 s
+Seq Bin     : 0.27823 s | p90: 0.27838 s
+Par Merge   : 0.13967 s | p90: 0.14017 s | Speedup (vs SeqMerge): 1.10x
+Par Bin     : 0.27020 s | p90: 0.27039 s | Speedup (vs SeqBin)  : 1.03x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 2 | Schedule: dynamic,1
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15283 s | p90: 0.15294 s
+Seq Bin     : 0.27796 s | p90: 0.27970 s
+Par Merge   : 0.07671 s | p90: 0.07675 s | Speedup (vs SeqMerge): 1.99x
+Par Bin     : 0.14238 s | p90: 0.14287 s | Speedup (vs SeqBin)  : 1.95x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 4 | Schedule: dynamic,1
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15594 s | p90: 0.15609 s
+Seq Bin     : 0.28023 s | p90: 0.28050 s
+Par Merge   : 0.04578 s | p90: 0.04594 s | Speedup (vs SeqMerge): 3.41x
+Par Bin     : 0.07989 s | p90: 0.08004 s | Speedup (vs SeqBin)  : 3.51x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 8 | Schedule: dynamic,1
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15638 s | p90: 0.15654 s
+Seq Bin     : 0.28025 s | p90: 0.28041 s
+Par Merge   : 0.02902 s | p90: 0.02907 s | Speedup (vs SeqMerge): 5.39x
+Par Bin     : 0.04551 s | p90: 0.04556 s | Speedup (vs SeqBin)  : 6.16x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 16 | Schedule: dynamic,1
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15516 s | p90: 0.15535 s
+Seq Bin     : 0.27780 s | p90: 0.27815 s
+Par Merge   : 0.02236 s | p90: 0.02254 s | Speedup (vs SeqMerge): 6.94x
+Par Bin     : 0.03029 s | p90: 0.03041 s | Speedup (vs SeqBin)  : 9.17x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 32 | Schedule: dynamic,1
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15581 s | p90: 0.15610 s
+Seq Bin     : 0.27770 s | p90: 0.27813 s
+Par Merge   : 0.02323 s | p90: 0.02331 s | Speedup (vs SeqMerge): 6.71x
+Par Bin     : 0.02606 s | p90: 0.02608 s | Speedup (vs SeqBin)  : 10.66x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 64 | Schedule: dynamic,1
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15550 s | p90: 0.15597 s
+Seq Bin     : 0.27757 s | p90: 0.27782 s
+Par Merge   : 0.02528 s | p90: 0.02538 s | Speedup (vs SeqMerge): 6.15x
+Par Bin     : 0.02643 s | p90: 0.02644 s | Speedup (vs SeqBin)  : 10.50x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 1 | Schedule: dynamic,2
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15418 s | p90: 0.15440 s
+Seq Bin     : 0.27941 s | p90: 0.27961 s
+Par Merge   : 0.13882 s | p90: 0.13972 s | Speedup (vs SeqMerge): 1.11x
+Par Bin     : 0.27045 s | p90: 0.27066 s | Speedup (vs SeqBin)  : 1.03x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 2 | Schedule: dynamic,2
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15424 s | p90: 0.15454 s
+Seq Bin     : 0.27930 s | p90: 0.28066 s
+Par Merge   : 0.07283 s | p90: 0.07293 s | Speedup (vs SeqMerge): 2.12x
+Par Bin     : 0.13972 s | p90: 0.13993 s | Speedup (vs SeqBin)  : 2.00x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 4 | Schedule: dynamic,2
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15472 s | p90: 0.15488 s
+Seq Bin     : 0.27890 s | p90: 0.27917 s
+Par Merge   : 0.04026 s | p90: 0.04052 s | Speedup (vs SeqMerge): 3.84x
+Par Bin     : 0.07525 s | p90: 0.07540 s | Speedup (vs SeqBin)  : 3.71x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 8 | Schedule: dynamic,2
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15426 s | p90: 0.15469 s
+Seq Bin     : 0.27829 s | p90: 0.27907 s
+Par Merge   : 0.02259 s | p90: 0.02270 s | Speedup (vs SeqMerge): 6.83x
+Par Bin     : 0.03992 s | p90: 0.03999 s | Speedup (vs SeqBin)  : 6.97x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 16 | Schedule: dynamic,2
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15474 s | p90: 0.15504 s
+Seq Bin     : 0.27721 s | p90: 0.27756 s
+Par Merge   : 0.01509 s | p90: 0.01511 s | Speedup (vs SeqMerge): 10.25x
+Par Bin     : 0.02380 s | p90: 0.02392 s | Speedup (vs SeqBin)  : 11.65x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 32 | Schedule: dynamic,2
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15568 s | p90: 0.15576 s
+Seq Bin     : 0.27761 s | p90: 0.27801 s
+Par Merge   : 0.01353 s | p90: 0.01363 s | Speedup (vs SeqMerge): 11.50x
+Par Bin     : 0.01689 s | p90: 0.01690 s | Speedup (vs SeqBin)  : 16.43x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 64 | Schedule: dynamic,2
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15554 s | p90: 0.15577 s
+Seq Bin     : 0.27770 s | p90: 0.27837 s
+Par Merge   : 0.01371 s | p90: 0.01379 s | Speedup (vs SeqMerge): 11.35x
+Par Bin     : 0.01464 s | p90: 0.01466 s | Speedup (vs SeqBin)  : 18.97x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 1 | Schedule: dynamic,8
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15434 s | p90: 0.15443 s
+Seq Bin     : 0.27935 s | p90: 0.27946 s
+Par Merge   : 0.13617 s | p90: 0.13651 s | Speedup (vs SeqMerge): 1.13x
+Par Bin     : 0.26811 s | p90: 0.26848 s | Speedup (vs SeqBin)  : 1.04x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 2 | Schedule: dynamic,8
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15386 s | p90: 0.15406 s
+Seq Bin     : 0.27910 s | p90: 0.28052 s
+Par Merge   : 0.06954 s | p90: 0.06972 s | Speedup (vs SeqMerge): 2.21x
+Par Bin     : 0.13627 s | p90: 0.13649 s | Speedup (vs SeqBin)  : 2.05x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 4 | Schedule: dynamic,8
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15356 s | p90: 0.15369 s
+Seq Bin     : 0.27779 s | p90: 0.27828 s
+Par Merge   : 0.03650 s | p90: 0.03658 s | Speedup (vs SeqMerge): 4.21x
+Par Bin     : 0.07165 s | p90: 0.07175 s | Speedup (vs SeqBin)  : 3.88x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 8 | Schedule: dynamic,8
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15401 s | p90: 0.15424 s
+Seq Bin     : 0.27802 s | p90: 0.27846 s
+Par Merge   : 0.01908 s | p90: 0.01912 s | Speedup (vs SeqMerge): 8.07x
+Par Bin     : 0.03695 s | p90: 0.03696 s | Speedup (vs SeqBin)  : 7.52x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 16 | Schedule: dynamic,8
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15497 s | p90: 0.15505 s
+Seq Bin     : 0.27735 s | p90: 0.27784 s
+Par Merge   : 0.01078 s | p90: 0.01083 s | Speedup (vs SeqMerge): 14.38x
+Par Bin     : 0.02030 s | p90: 0.02037 s | Speedup (vs SeqBin)  : 13.66x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 32 | Schedule: dynamic,8
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15658 s | p90: 0.15674 s
+Seq Bin     : 0.27885 s | p90: 0.27948 s
+Par Merge   : 0.00709 s | p90: 0.00711 s | Speedup (vs SeqMerge): 22.09x
+Par Bin     : 0.01103 s | p90: 0.01104 s | Speedup (vs SeqBin)  : 25.28x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 64 | Schedule: dynamic,8
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15558 s | p90: 0.15565 s
+Seq Bin     : 0.27773 s | p90: 0.27831 s
+Par Merge   : 0.00552 s | p90: 0.00559 s | Speedup (vs SeqMerge): 28.16x
+Par Bin     : 0.00662 s | p90: 0.00664 s | Speedup (vs SeqBin)  : 41.92x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 1 | Schedule: dynamic,64
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15297 s | p90: 0.15309 s
+Seq Bin     : 0.27794 s | p90: 0.27804 s
+Par Merge   : 0.13308 s | p90: 0.13354 s | Speedup (vs SeqMerge): 1.15x
+Par Bin     : 0.26600 s | p90: 0.26624 s | Speedup (vs SeqBin)  : 1.04x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 2 | Schedule: dynamic,64
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15309 s | p90: 0.15367 s
+Seq Bin     : 0.27807 s | p90: 0.27847 s
+Par Merge   : 0.06748 s | p90: 0.06763 s | Speedup (vs SeqMerge): 2.27x
+Par Bin     : 0.13415 s | p90: 0.13479 s | Speedup (vs SeqBin)  : 2.07x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 4 | Schedule: dynamic,64
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15305 s | p90: 0.15325 s
+Seq Bin     : 0.27729 s | p90: 0.27764 s
+Par Merge   : 0.03525 s | p90: 0.03532 s | Speedup (vs SeqMerge): 4.34x
+Par Bin     : 0.07037 s | p90: 0.07045 s | Speedup (vs SeqBin)  : 3.94x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 8 | Schedule: dynamic,64
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15349 s | p90: 0.15386 s
+Seq Bin     : 0.27733 s | p90: 0.27780 s
+Par Merge   : 0.01818 s | p90: 0.01823 s | Speedup (vs SeqMerge): 8.44x
+Par Bin     : 0.03613 s | p90: 0.03614 s | Speedup (vs SeqBin)  : 7.68x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 16 | Schedule: dynamic,64
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15543 s | p90: 0.15553 s
+Seq Bin     : 0.27788 s | p90: 0.27822 s
+Par Merge   : 0.01011 s | p90: 0.01019 s | Speedup (vs SeqMerge): 15.37x
+Par Bin     : 0.01988 s | p90: 0.02001 s | Speedup (vs SeqBin)  : 13.98x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 32 | Schedule: dynamic,64
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15655 s | p90: 0.15660 s
+Seq Bin     : 0.27872 s | p90: 0.27893 s
+Par Merge   : 0.00554 s | p90: 0.00560 s | Speedup (vs SeqMerge): 28.24x
+Par Bin     : 0.01022 s | p90: 0.01022 s | Speedup (vs SeqBin)  : 27.28x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 64 | Schedule: dynamic,64
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15566 s | p90: 0.15573 s
+Seq Bin     : 0.27788 s | p90: 0.27814 s
+Par Merge   : 0.00353 s | p90: 0.00387 s | Speedup (vs SeqMerge): 44.04x
+Par Bin     : 0.00797 s | p90: 0.00801 s | Speedup (vs SeqBin)  : 34.86x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 1 | Schedule: guided
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15279 s | p90: 0.15290 s
+Seq Bin     : 0.27784 s | p90: 0.27811 s
+Par Merge   : 0.13347 s | p90: 0.13412 s | Speedup (vs SeqMerge): 1.14x
+Par Bin     : 0.26547 s | p90: 0.26564 s | Speedup (vs SeqBin)  : 1.05x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 2 | Schedule: guided
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15258 s | p90: 0.15269 s
+Seq Bin     : 0.27736 s | p90: 0.27765 s
+Par Merge   : 0.11913 s | p90: 0.11973 s | Speedup (vs SeqMerge): 1.28x
+Par Bin     : 0.24118 s | p90: 0.24150 s | Speedup (vs SeqBin)  : 1.15x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 4 | Schedule: guided
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15385 s | p90: 0.15409 s
+Seq Bin     : 0.27830 s | p90: 0.27848 s
+Par Merge   : 0.09810 s | p90: 0.09833 s | Speedup (vs SeqMerge): 1.57x
+Par Bin     : 0.20134 s | p90: 0.20139 s | Speedup (vs SeqBin)  : 1.38x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 8 | Schedule: guided
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15379 s | p90: 0.15401 s
+Seq Bin     : 0.27795 s | p90: 0.27826 s
+Par Merge   : 0.07277 s | p90: 0.07324 s | Speedup (vs SeqMerge): 2.11x
+Par Bin     : 0.15316 s | p90: 0.15330 s | Speedup (vs SeqBin)  : 1.81x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 16 | Schedule: guided
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15505 s | p90: 0.15521 s
+Seq Bin     : 0.27803 s | p90: 0.27841 s
+Par Merge   : 0.05460 s | p90: 0.05478 s | Speedup (vs SeqMerge): 2.84x
+Par Bin     : 0.11524 s | p90: 0.11530 s | Speedup (vs SeqBin)  : 2.41x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 32 | Schedule: guided
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15528 s | p90: 0.15537 s
+Seq Bin     : 0.27784 s | p90: 0.27808 s
+Par Merge   : 0.03943 s | p90: 0.03978 s | Speedup (vs SeqMerge): 3.94x
+Par Bin     : 0.08391 s | p90: 0.08406 s | Speedup (vs SeqBin)  : 3.31x
+Running: ../datasets/Amazon0601_converted.txt | Threads: 64 | Schedule: guided
+Dataset: ../datasets/Amazon0601_converted.txt | V = 403394 | E (CSR) = 2443408 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 3986507
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.15625 s | p90: 0.15677 s
+Seq Bin     : 0.27819 s | p90: 0.27838 s
+Par Merge   : 0.02813 s | p90: 0.02847 s | Speedup (vs SeqMerge): 5.55x
+Par Bin     : 0.06003 s | p90: 0.06049 s | Speedup (vs SeqBin)  : 4.63x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 1 | Schedule: static
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03079 s | p90: 0.03088 s
+Seq Bin     : 0.07350 s | p90: 0.07362 s
+Par Merge   : 0.02621 s | p90: 0.02629 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.06806 s | p90: 0.06811 s | Speedup (vs SeqBin)  : 1.08x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 2 | Schedule: static
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03112 s | p90: 0.03132 s
+Seq Bin     : 0.07382 s | p90: 0.07388 s
+Par Merge   : 0.02324 s | p90: 0.02328 s | Speedup (vs SeqMerge): 1.34x
+Par Bin     : 0.06152 s | p90: 0.06165 s | Speedup (vs SeqBin)  : 1.20x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 4 | Schedule: static
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03160 s | p90: 0.03167 s
+Seq Bin     : 0.07351 s | p90: 0.07371 s
+Par Merge   : 0.01500 s | p90: 0.01508 s | Speedup (vs SeqMerge): 2.11x
+Par Bin     : 0.03991 s | p90: 0.04000 s | Speedup (vs SeqBin)  : 1.84x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 8 | Schedule: static
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03190 s | p90: 0.03196 s
+Seq Bin     : 0.07350 s | p90: 0.07359 s
+Par Merge   : 0.00863 s | p90: 0.00868 s | Speedup (vs SeqMerge): 3.70x
+Par Bin     : 0.02377 s | p90: 0.02385 s | Speedup (vs SeqBin)  : 3.09x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 16 | Schedule: static
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03363 s | p90: 0.03369 s
+Seq Bin     : 0.07383 s | p90: 0.07393 s
+Par Merge   : 0.00505 s | p90: 0.00506 s | Speedup (vs SeqMerge): 6.67x
+Par Bin     : 0.01320 s | p90: 0.01326 s | Speedup (vs SeqBin)  : 5.59x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 32 | Schedule: static
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03400 s | p90: 0.03414 s
+Seq Bin     : 0.07380 s | p90: 0.07389 s
+Par Merge   : 0.00281 s | p90: 0.00282 s | Speedup (vs SeqMerge): 12.12x
+Par Bin     : 0.00732 s | p90: 0.00733 s | Speedup (vs SeqBin)  : 10.08x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 64 | Schedule: static
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03412 s | p90: 0.03416 s
+Seq Bin     : 0.07378 s | p90: 0.07382 s
+Par Merge   : 0.00168 s | p90: 0.00173 s | Speedup (vs SeqMerge): 20.26x
+Par Bin     : 0.00417 s | p90: 0.00419 s | Speedup (vs SeqBin)  : 17.69x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 1 | Schedule: dynamic,1
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03092 s | p90: 0.03123 s
+Seq Bin     : 0.07399 s | p90: 0.07414 s
+Par Merge   : 0.02678 s | p90: 0.02686 s | Speedup (vs SeqMerge): 1.15x
+Par Bin     : 0.06890 s | p90: 0.06914 s | Speedup (vs SeqBin)  : 1.07x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 2 | Schedule: dynamic,1
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03067 s | p90: 0.03096 s
+Seq Bin     : 0.07349 s | p90: 0.07359 s
+Par Merge   : 0.01352 s | p90: 0.01360 s | Speedup (vs SeqMerge): 2.27x
+Par Bin     : 0.03456 s | p90: 0.03461 s | Speedup (vs SeqBin)  : 2.13x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 4 | Schedule: dynamic,1
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03155 s | p90: 0.03162 s
+Seq Bin     : 0.07344 s | p90: 0.07355 s
+Par Merge   : 0.00729 s | p90: 0.00735 s | Speedup (vs SeqMerge): 4.33x
+Par Bin     : 0.01828 s | p90: 0.01836 s | Speedup (vs SeqBin)  : 4.02x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 8 | Schedule: dynamic,1
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03190 s | p90: 0.03191 s
+Seq Bin     : 0.07347 s | p90: 0.07350 s
+Par Merge   : 0.00391 s | p90: 0.00391 s | Speedup (vs SeqMerge): 8.17x
+Par Bin     : 0.00948 s | p90: 0.00949 s | Speedup (vs SeqBin)  : 7.75x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 16 | Schedule: dynamic,1
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03354 s | p90: 0.03374 s
+Seq Bin     : 0.07380 s | p90: 0.07383 s
+Par Merge   : 0.00249 s | p90: 0.00251 s | Speedup (vs SeqMerge): 13.46x
+Par Bin     : 0.00538 s | p90: 0.00543 s | Speedup (vs SeqBin)  : 13.71x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 32 | Schedule: dynamic,1
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03408 s | p90: 0.03417 s
+Seq Bin     : 0.07380 s | p90: 0.07399 s
+Par Merge   : 0.00195 s | p90: 0.00210 s | Speedup (vs SeqMerge): 17.47x
+Par Bin     : 0.00310 s | p90: 0.00311 s | Speedup (vs SeqBin)  : 23.80x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 64 | Schedule: dynamic,1
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03411 s | p90: 0.03420 s
+Seq Bin     : 0.07386 s | p90: 0.07397 s
+Par Merge   : 0.00177 s | p90: 0.00187 s | Speedup (vs SeqMerge): 19.31x
+Par Bin     : 0.00203 s | p90: 0.00203 s | Speedup (vs SeqBin)  : 36.39x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 1 | Schedule: dynamic,2
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03105 s | p90: 0.03124 s
+Seq Bin     : 0.07385 s | p90: 0.07405 s
+Par Merge   : 0.02673 s | p90: 0.02682 s | Speedup (vs SeqMerge): 1.16x
+Par Bin     : 0.06870 s | p90: 0.06886 s | Speedup (vs SeqBin)  : 1.07x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 2 | Schedule: dynamic,2
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03112 s | p90: 0.03136 s
+Seq Bin     : 0.07388 s | p90: 0.07432 s
+Par Merge   : 0.01362 s | p90: 0.01375 s | Speedup (vs SeqMerge): 2.29x
+Par Bin     : 0.03469 s | p90: 0.03473 s | Speedup (vs SeqBin)  : 2.13x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 4 | Schedule: dynamic,2
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03199 s | p90: 0.03207 s
+Seq Bin     : 0.07385 s | p90: 0.07387 s
+Par Merge   : 0.00731 s | p90: 0.00731 s | Speedup (vs SeqMerge): 4.38x
+Par Bin     : 0.01834 s | p90: 0.01842 s | Speedup (vs SeqBin)  : 4.03x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 8 | Schedule: dynamic,2
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03221 s | p90: 0.03222 s
+Seq Bin     : 0.07381 s | p90: 0.07387 s
+Par Merge   : 0.00384 s | p90: 0.00385 s | Speedup (vs SeqMerge): 8.38x
+Par Bin     : 0.00946 s | p90: 0.00947 s | Speedup (vs SeqBin)  : 7.80x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 16 | Schedule: dynamic,2
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03325 s | p90: 0.03352 s
+Seq Bin     : 0.07351 s | p90: 0.07356 s
+Par Merge   : 0.00229 s | p90: 0.00229 s | Speedup (vs SeqMerge): 14.54x
+Par Bin     : 0.00529 s | p90: 0.00529 s | Speedup (vs SeqBin)  : 13.90x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 32 | Schedule: dynamic,2
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03405 s | p90: 0.03421 s
+Seq Bin     : 0.07381 s | p90: 0.07392 s
+Par Merge   : 0.00150 s | p90: 0.00157 s | Speedup (vs SeqMerge): 22.73x
+Par Bin     : 0.00282 s | p90: 0.00283 s | Speedup (vs SeqBin)  : 26.16x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 64 | Schedule: dynamic,2
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03396 s | p90: 0.03403 s
+Seq Bin     : 0.07361 s | p90: 0.07376 s
+Par Merge   : 0.00127 s | p90: 0.00138 s | Speedup (vs SeqMerge): 26.83x
+Par Bin     : 0.00159 s | p90: 0.00160 s | Speedup (vs SeqBin)  : 46.23x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 1 | Schedule: dynamic,8
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03109 s | p90: 0.03121 s
+Seq Bin     : 0.07384 s | p90: 0.07388 s
+Par Merge   : 0.02659 s | p90: 0.02668 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.06852 s | p90: 0.06863 s | Speedup (vs SeqBin)  : 1.08x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 2 | Schedule: dynamic,8
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03078 s | p90: 0.03089 s
+Seq Bin     : 0.07352 s | p90: 0.07361 s
+Par Merge   : 0.01338 s | p90: 0.01349 s | Speedup (vs SeqMerge): 2.30x
+Par Bin     : 0.03436 s | p90: 0.03445 s | Speedup (vs SeqBin)  : 2.14x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 4 | Schedule: dynamic,8
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03194 s | p90: 0.03204 s
+Seq Bin     : 0.07382 s | p90: 0.07395 s
+Par Merge   : 0.00721 s | p90: 0.00727 s | Speedup (vs SeqMerge): 4.43x
+Par Bin     : 0.01824 s | p90: 0.01828 s | Speedup (vs SeqBin)  : 4.05x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 8 | Schedule: dynamic,8
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03187 s | p90: 0.03188 s
+Seq Bin     : 0.07348 s | p90: 0.07359 s
+Par Merge   : 0.00371 s | p90: 0.00371 s | Speedup (vs SeqMerge): 8.59x
+Par Bin     : 0.00934 s | p90: 0.00934 s | Speedup (vs SeqBin)  : 7.87x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 16 | Schedule: dynamic,8
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03316 s | p90: 0.03346 s
+Seq Bin     : 0.07346 s | p90: 0.07348 s
+Par Merge   : 0.00219 s | p90: 0.00219 s | Speedup (vs SeqMerge): 15.17x
+Par Bin     : 0.00514 s | p90: 0.00515 s | Speedup (vs SeqBin)  : 14.29x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 32 | Schedule: dynamic,8
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03371 s | p90: 0.03385 s
+Seq Bin     : 0.07346 s | p90: 0.07354 s
+Par Merge   : 0.00126 s | p90: 0.00137 s | Speedup (vs SeqMerge): 26.72x
+Par Bin     : 0.00267 s | p90: 0.00268 s | Speedup (vs SeqBin)  : 27.49x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 64 | Schedule: dynamic,8
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03417 s | p90: 0.03427 s
+Seq Bin     : 0.07381 s | p90: 0.07391 s
+Par Merge   : 0.00098 s | p90: 0.00102 s | Speedup (vs SeqMerge): 34.75x
+Par Bin     : 0.00163 s | p90: 0.00165 s | Speedup (vs SeqBin)  : 45.23x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 1 | Schedule: dynamic,64
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03062 s | p90: 0.03084 s
+Seq Bin     : 0.07346 s | p90: 0.07348 s
+Par Merge   : 0.02622 s | p90: 0.02630 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.06807 s | p90: 0.06823 s | Speedup (vs SeqBin)  : 1.08x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 2 | Schedule: dynamic,64
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03070 s | p90: 0.03101 s
+Seq Bin     : 0.07354 s | p90: 0.07368 s
+Par Merge   : 0.01331 s | p90: 0.01335 s | Speedup (vs SeqMerge): 2.31x
+Par Bin     : 0.03433 s | p90: 0.03445 s | Speedup (vs SeqBin)  : 2.14x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 4 | Schedule: dynamic,64
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03172 s | p90: 0.03175 s
+Seq Bin     : 0.07355 s | p90: 0.07366 s
+Par Merge   : 0.00712 s | p90: 0.00717 s | Speedup (vs SeqMerge): 4.46x
+Par Bin     : 0.01809 s | p90: 0.01813 s | Speedup (vs SeqBin)  : 4.07x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 8 | Schedule: dynamic,64
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03192 s | p90: 0.03199 s
+Seq Bin     : 0.07351 s | p90: 0.07363 s
+Par Merge   : 0.00369 s | p90: 0.00369 s | Speedup (vs SeqMerge): 8.65x
+Par Bin     : 0.00931 s | p90: 0.00932 s | Speedup (vs SeqBin)  : 7.89x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 16 | Schedule: dynamic,64
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03357 s | p90: 0.03365 s
+Seq Bin     : 0.07384 s | p90: 0.07390 s
+Par Merge   : 0.00219 s | p90: 0.00220 s | Speedup (vs SeqMerge): 15.31x
+Par Bin     : 0.00523 s | p90: 0.00527 s | Speedup (vs SeqBin)  : 14.12x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 32 | Schedule: dynamic,64
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03380 s | p90: 0.03385 s
+Seq Bin     : 0.07350 s | p90: 0.07375 s
+Par Merge   : 0.00137 s | p90: 0.00150 s | Speedup (vs SeqMerge): 24.60x
+Par Bin     : 0.00276 s | p90: 0.00277 s | Speedup (vs SeqBin)  : 26.67x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 64 | Schedule: dynamic,64
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03381 s | p90: 0.03388 s
+Seq Bin     : 0.07349 s | p90: 0.07354 s
+Par Merge   : 0.00117 s | p90: 0.00127 s | Speedup (vs SeqMerge): 28.96x
+Par Bin     : 0.00172 s | p90: 0.00174 s | Speedup (vs SeqBin)  : 42.78x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 1 | Schedule: guided
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03086 s | p90: 0.03104 s
+Seq Bin     : 0.07361 s | p90: 0.07370 s
+Par Merge   : 0.02631 s | p90: 0.02634 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.06822 s | p90: 0.06834 s | Speedup (vs SeqBin)  : 1.08x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 2 | Schedule: guided
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03126 s | p90: 0.03143 s
+Seq Bin     : 0.07388 s | p90: 0.07396 s
+Par Merge   : 0.02331 s | p90: 0.02333 s | Speedup (vs SeqMerge): 1.34x
+Par Bin     : 0.06144 s | p90: 0.06175 s | Speedup (vs SeqBin)  : 1.20x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 4 | Schedule: guided
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03162 s | p90: 0.03182 s
+Seq Bin     : 0.07355 s | p90: 0.07377 s
+Par Merge   : 0.01511 s | p90: 0.01519 s | Speedup (vs SeqMerge): 2.09x
+Par Bin     : 0.04002 s | p90: 0.04015 s | Speedup (vs SeqBin)  : 1.84x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 8 | Schedule: guided
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03194 s | p90: 0.03211 s
+Seq Bin     : 0.07353 s | p90: 0.07440 s
+Par Merge   : 0.00865 s | p90: 0.00867 s | Speedup (vs SeqMerge): 3.69x
+Par Bin     : 0.02386 s | p90: 0.02397 s | Speedup (vs SeqBin)  : 3.08x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 16 | Schedule: guided
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03330 s | p90: 0.03335 s
+Seq Bin     : 0.07348 s | p90: 0.07365 s
+Par Merge   : 0.00475 s | p90: 0.00480 s | Speedup (vs SeqMerge): 7.00x
+Par Bin     : 0.01308 s | p90: 0.01312 s | Speedup (vs SeqBin)  : 5.62x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 32 | Schedule: guided
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03364 s | p90: 0.03375 s
+Seq Bin     : 0.07343 s | p90: 0.07355 s
+Par Merge   : 0.00261 s | p90: 0.00274 s | Speedup (vs SeqMerge): 12.87x
+Par Bin     : 0.00701 s | p90: 0.00703 s | Speedup (vs SeqBin)  : 10.48x
+Running: ../datasets/CA-AstroPh_converted.txt | Threads: 64 | Schedule: guided
+Dataset: ../datasets/CA-AstroPh_converted.txt | V = 18772 | E (CSR) = 198050 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1351441
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.03388 s | p90: 0.03397 s
+Seq Bin     : 0.07360 s | p90: 0.07393 s
+Par Merge   : 0.00185 s | p90: 0.00217 s | Speedup (vs SeqMerge): 18.34x
+Par Bin     : 0.00385 s | p90: 0.00386 s | Speedup (vs SeqBin)  : 19.11x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 1 | Schedule: static
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01860 s | p90: 0.01862 s
+Seq Bin     : 0.05268 s | p90: 0.05280 s
+Par Merge   : 0.01589 s | p90: 0.01598 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.05006 s | p90: 0.05011 s | Speedup (vs SeqBin)  : 1.05x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 2 | Schedule: static
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01865 s | p90: 0.01871 s
+Seq Bin     : 0.05270 s | p90: 0.05272 s
+Par Merge   : 0.00956 s | p90: 0.00964 s | Speedup (vs SeqMerge): 1.95x
+Par Bin     : 0.02930 s | p90: 0.02941 s | Speedup (vs SeqBin)  : 1.80x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 4 | Schedule: static
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01950 s | p90: 0.01961 s
+Seq Bin     : 0.05270 s | p90: 0.05280 s
+Par Merge   : 0.00711 s | p90: 0.00713 s | Speedup (vs SeqMerge): 2.74x
+Par Bin     : 0.02267 s | p90: 0.02273 s | Speedup (vs SeqBin)  : 2.32x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 8 | Schedule: static
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01977 s | p90: 0.01979 s
+Seq Bin     : 0.05269 s | p90: 0.05284 s
+Par Merge   : 0.00464 s | p90: 0.00464 s | Speedup (vs SeqMerge): 4.26x
+Par Bin     : 0.01707 s | p90: 0.01711 s | Speedup (vs SeqBin)  : 3.09x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 16 | Schedule: static
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02120 s | p90: 0.02131 s
+Seq Bin     : 0.05268 s | p90: 0.05272 s
+Par Merge   : 0.00411 s | p90: 0.00412 s | Speedup (vs SeqMerge): 5.15x
+Par Bin     : 0.01550 s | p90: 0.01560 s | Speedup (vs SeqBin)  : 3.40x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 32 | Schedule: static
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02169 s | p90: 0.02174 s
+Seq Bin     : 0.05271 s | p90: 0.05292 s
+Par Merge   : 0.00301 s | p90: 0.00302 s | Speedup (vs SeqMerge): 7.20x
+Par Bin     : 0.01178 s | p90: 0.01181 s | Speedup (vs SeqBin)  : 4.47x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 64 | Schedule: static
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02173 s | p90: 0.02177 s
+Seq Bin     : 0.05275 s | p90: 0.05282 s
+Par Merge   : 0.00224 s | p90: 0.00245 s | Speedup (vs SeqMerge): 9.69x
+Par Bin     : 0.00673 s | p90: 0.00674 s | Speedup (vs SeqBin)  : 7.84x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 1 | Schedule: dynamic,1
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01864 s | p90: 0.01882 s
+Seq Bin     : 0.05273 s | p90: 0.05342 s
+Par Merge   : 0.01604 s | p90: 0.01632 s | Speedup (vs SeqMerge): 1.16x
+Par Bin     : 0.05014 s | p90: 0.05021 s | Speedup (vs SeqBin)  : 1.05x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 2 | Schedule: dynamic,1
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01885 s | p90: 0.01888 s
+Seq Bin     : 0.05272 s | p90: 0.05276 s
+Par Merge   : 0.00816 s | p90: 0.00819 s | Speedup (vs SeqMerge): 2.31x
+Par Bin     : 0.02517 s | p90: 0.02525 s | Speedup (vs SeqBin)  : 2.09x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 4 | Schedule: dynamic,1
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01941 s | p90: 0.01946 s
+Seq Bin     : 0.05273 s | p90: 0.05278 s
+Par Merge   : 0.00440 s | p90: 0.00441 s | Speedup (vs SeqMerge): 4.41x
+Par Bin     : 0.01336 s | p90: 0.01344 s | Speedup (vs SeqBin)  : 3.95x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 8 | Schedule: dynamic,1
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01977 s | p90: 0.01979 s
+Seq Bin     : 0.05273 s | p90: 0.05276 s
+Par Merge   : 0.00236 s | p90: 0.00238 s | Speedup (vs SeqMerge): 8.36x
+Par Bin     : 0.00701 s | p90: 0.00702 s | Speedup (vs SeqBin)  : 7.52x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 16 | Schedule: dynamic,1
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02112 s | p90: 0.02118 s
+Seq Bin     : 0.05272 s | p90: 0.05284 s
+Par Merge   : 0.00149 s | p90: 0.00151 s | Speedup (vs SeqMerge): 14.20x
+Par Bin     : 0.00404 s | p90: 0.00408 s | Speedup (vs SeqBin)  : 13.06x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 32 | Schedule: dynamic,1
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02169 s | p90: 0.02172 s
+Seq Bin     : 0.05274 s | p90: 0.05280 s
+Par Merge   : 0.00104 s | p90: 0.00120 s | Speedup (vs SeqMerge): 20.79x
+Par Bin     : 0.00225 s | p90: 0.00227 s | Speedup (vs SeqBin)  : 23.45x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 64 | Schedule: dynamic,1
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02173 s | p90: 0.02175 s
+Seq Bin     : 0.05272 s | p90: 0.05278 s
+Par Merge   : 0.00096 s | p90: 0.00134 s | Speedup (vs SeqMerge): 22.63x
+Par Bin     : 0.00193 s | p90: 0.00194 s | Speedup (vs SeqBin)  : 27.26x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 1 | Schedule: dynamic,2
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01860 s | p90: 0.01863 s
+Seq Bin     : 0.05272 s | p90: 0.05280 s
+Par Merge   : 0.01591 s | p90: 0.01604 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.05009 s | p90: 0.05015 s | Speedup (vs SeqBin)  : 1.05x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 2 | Schedule: dynamic,2
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01879 s | p90: 0.01896 s
+Seq Bin     : 0.05275 s | p90: 0.05279 s
+Par Merge   : 0.00813 s | p90: 0.00821 s | Speedup (vs SeqMerge): 2.31x
+Par Bin     : 0.02520 s | p90: 0.02526 s | Speedup (vs SeqBin)  : 2.09x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 4 | Schedule: dynamic,2
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01940 s | p90: 0.01948 s
+Seq Bin     : 0.05271 s | p90: 0.05280 s
+Par Merge   : 0.00438 s | p90: 0.00443 s | Speedup (vs SeqMerge): 4.43x
+Par Bin     : 0.01336 s | p90: 0.01341 s | Speedup (vs SeqBin)  : 3.94x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 8 | Schedule: dynamic,2
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01975 s | p90: 0.01981 s
+Seq Bin     : 0.05272 s | p90: 0.05292 s
+Par Merge   : 0.00236 s | p90: 0.00237 s | Speedup (vs SeqMerge): 8.38x
+Par Bin     : 0.00700 s | p90: 0.00700 s | Speedup (vs SeqBin)  : 7.54x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 16 | Schedule: dynamic,2
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02119 s | p90: 0.02122 s
+Seq Bin     : 0.05271 s | p90: 0.05276 s
+Par Merge   : 0.00147 s | p90: 0.00149 s | Speedup (vs SeqMerge): 14.39x
+Par Bin     : 0.00402 s | p90: 0.00403 s | Speedup (vs SeqBin)  : 13.12x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 32 | Schedule: dynamic,2
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02169 s | p90: 0.02171 s
+Seq Bin     : 0.05274 s | p90: 0.05375 s
+Par Merge   : 0.00100 s | p90: 0.00117 s | Speedup (vs SeqMerge): 21.76x
+Par Bin     : 0.00224 s | p90: 0.00225 s | Speedup (vs SeqBin)  : 23.50x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 64 | Schedule: dynamic,2
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02173 s | p90: 0.02179 s
+Seq Bin     : 0.05268 s | p90: 0.05284 s
+Par Merge   : 0.00121 s | p90: 0.00153 s | Speedup (vs SeqMerge): 17.96x
+Par Bin     : 0.00189 s | p90: 0.00190 s | Speedup (vs SeqBin)  : 27.91x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 1 | Schedule: dynamic,8
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01860 s | p90: 0.01867 s
+Seq Bin     : 0.05270 s | p90: 0.05281 s
+Par Merge   : 0.01586 s | p90: 0.01592 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.05012 s | p90: 0.05026 s | Speedup (vs SeqBin)  : 1.05x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 2 | Schedule: dynamic,8
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01887 s | p90: 0.01893 s
+Seq Bin     : 0.05273 s | p90: 0.05283 s
+Par Merge   : 0.00811 s | p90: 0.00813 s | Speedup (vs SeqMerge): 2.33x
+Par Bin     : 0.02516 s | p90: 0.02526 s | Speedup (vs SeqBin)  : 2.10x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 4 | Schedule: dynamic,8
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01943 s | p90: 0.01951 s
+Seq Bin     : 0.05269 s | p90: 0.05277 s
+Par Merge   : 0.00437 s | p90: 0.00438 s | Speedup (vs SeqMerge): 4.45x
+Par Bin     : 0.01331 s | p90: 0.01337 s | Speedup (vs SeqBin)  : 3.96x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 8 | Schedule: dynamic,8
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01977 s | p90: 0.01983 s
+Seq Bin     : 0.05268 s | p90: 0.05288 s
+Par Merge   : 0.00234 s | p90: 0.00236 s | Speedup (vs SeqMerge): 8.44x
+Par Bin     : 0.00700 s | p90: 0.00700 s | Speedup (vs SeqBin)  : 7.53x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 16 | Schedule: dynamic,8
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02119 s | p90: 0.02125 s
+Seq Bin     : 0.05271 s | p90: 0.05276 s
+Par Merge   : 0.00146 s | p90: 0.00148 s | Speedup (vs SeqMerge): 14.48x
+Par Bin     : 0.00402 s | p90: 0.00404 s | Speedup (vs SeqBin)  : 13.13x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 32 | Schedule: dynamic,8
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02168 s | p90: 0.02170 s
+Seq Bin     : 0.05269 s | p90: 0.05279 s
+Par Merge   : 0.00117 s | p90: 0.00120 s | Speedup (vs SeqMerge): 18.50x
+Par Bin     : 0.00312 s | p90: 0.00313 s | Speedup (vs SeqBin)  : 16.91x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 64 | Schedule: dynamic,8
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02172 s | p90: 0.02176 s
+Seq Bin     : 0.05274 s | p90: 0.05280 s
+Par Merge   : 0.00118 s | p90: 0.00124 s | Speedup (vs SeqMerge): 18.48x
+Par Bin     : 0.00274 s | p90: 0.00275 s | Speedup (vs SeqBin)  : 19.22x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 1 | Schedule: dynamic,64
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01858 s | p90: 0.01865 s
+Seq Bin     : 0.05271 s | p90: 0.05279 s
+Par Merge   : 0.01591 s | p90: 0.01600 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.05007 s | p90: 0.05017 s | Speedup (vs SeqBin)  : 1.05x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 2 | Schedule: dynamic,64
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01882 s | p90: 0.01888 s
+Seq Bin     : 0.05271 s | p90: 0.05277 s
+Par Merge   : 0.00809 s | p90: 0.00812 s | Speedup (vs SeqMerge): 2.33x
+Par Bin     : 0.02518 s | p90: 0.02532 s | Speedup (vs SeqBin)  : 2.09x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 4 | Schedule: dynamic,64
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01941 s | p90: 0.01944 s
+Seq Bin     : 0.05277 s | p90: 0.05290 s
+Par Merge   : 0.00438 s | p90: 0.00439 s | Speedup (vs SeqMerge): 4.43x
+Par Bin     : 0.01336 s | p90: 0.01341 s | Speedup (vs SeqBin)  : 3.95x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 8 | Schedule: dynamic,64
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01975 s | p90: 0.01976 s
+Seq Bin     : 0.05272 s | p90: 0.05281 s
+Par Merge   : 0.00233 s | p90: 0.00234 s | Speedup (vs SeqMerge): 8.47x
+Par Bin     : 0.00821 s | p90: 0.00823 s | Speedup (vs SeqBin)  : 6.42x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 16 | Schedule: dynamic,64
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02116 s | p90: 0.02122 s
+Seq Bin     : 0.05271 s | p90: 0.05280 s
+Par Merge   : 0.00189 s | p90: 0.00190 s | Speedup (vs SeqMerge): 11.22x
+Par Bin     : 0.00699 s | p90: 0.00700 s | Speedup (vs SeqBin)  : 7.54x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 32 | Schedule: dynamic,64
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02167 s | p90: 0.02172 s
+Seq Bin     : 0.05270 s | p90: 0.05274 s
+Par Merge   : 0.00191 s | p90: 0.00222 s | Speedup (vs SeqMerge): 11.33x
+Par Bin     : 0.00650 s | p90: 0.00652 s | Speedup (vs SeqBin)  : 8.10x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 64 | Schedule: dynamic,64
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02173 s | p90: 0.02180 s
+Seq Bin     : 0.05272 s | p90: 0.05279 s
+Par Merge   : 0.00170 s | p90: 0.00202 s | Speedup (vs SeqMerge): 12.78x
+Par Bin     : 0.00652 s | p90: 0.00655 s | Speedup (vs SeqBin)  : 8.08x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 1 | Schedule: guided
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01860 s | p90: 0.01862 s
+Seq Bin     : 0.05272 s | p90: 0.05275 s
+Par Merge   : 0.01584 s | p90: 0.01591 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 0.05003 s | p90: 0.05010 s | Speedup (vs SeqBin)  : 1.05x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 2 | Schedule: guided
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01868 s | p90: 0.01875 s
+Seq Bin     : 0.05268 s | p90: 0.05276 s
+Par Merge   : 0.00955 s | p90: 0.00961 s | Speedup (vs SeqMerge): 1.96x
+Par Bin     : 0.02927 s | p90: 0.02943 s | Speedup (vs SeqBin)  : 1.80x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 4 | Schedule: guided
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01958 s | p90: 0.01964 s
+Seq Bin     : 0.05270 s | p90: 0.05274 s
+Par Merge   : 0.00652 s | p90: 0.00657 s | Speedup (vs SeqMerge): 3.00x
+Par Bin     : 0.02499 s | p90: 0.02504 s | Speedup (vs SeqBin)  : 2.11x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 8 | Schedule: guided
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.01979 s | p90: 0.01981 s
+Seq Bin     : 0.05272 s | p90: 0.05276 s
+Par Merge   : 0.00415 s | p90: 0.00416 s | Speedup (vs SeqMerge): 4.76x
+Par Bin     : 0.01651 s | p90: 0.01657 s | Speedup (vs SeqBin)  : 3.19x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 16 | Schedule: guided
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02122 s | p90: 0.02127 s
+Seq Bin     : 0.05268 s | p90: 0.05270 s
+Par Merge   : 0.00303 s | p90: 0.00303 s | Speedup (vs SeqMerge): 7.01x
+Par Bin     : 0.01205 s | p90: 0.01211 s | Speedup (vs SeqBin)  : 4.37x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 32 | Schedule: guided
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02166 s | p90: 0.02168 s
+Seq Bin     : 0.05274 s | p90: 0.05277 s
+Par Merge   : 0.00220 s | p90: 0.00248 s | Speedup (vs SeqMerge): 9.83x
+Par Bin     : 0.00808 s | p90: 0.00810 s | Speedup (vs SeqBin)  : 6.52x
+Running: ../datasets/facebook_combined_converted.txt | Threads: 64 | Schedule: guided
+Dataset: ../datasets/facebook_combined_converted.txt | V = 4039 | E (CSR) = 88234 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 1612010
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.02172 s | p90: 0.02174 s
+Seq Bin     : 0.05274 s | p90: 0.05282 s
+Par Merge   : 0.00161 s | p90: 0.00170 s | Speedup (vs SeqMerge): 13.48x
+Par Bin     : 0.00412 s | p90: 0.00414 s | Speedup (vs SeqBin)  : 12.81x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 1 | Schedule: static
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00138 s
+Seq Bin     : 0.00226 s | p90: 0.00227 s
+Par Merge   : 0.00119 s | p90: 0.00119 s | Speedup (vs SeqMerge): 1.16x
+Par Bin     : 0.00217 s | p90: 0.00218 s | Speedup (vs SeqBin)  : 1.04x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 2 | Schedule: static
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00142 s
+Seq Bin     : 0.00227 s | p90: 0.00236 s
+Par Merge   : 0.00107 s | p90: 0.00112 s | Speedup (vs SeqMerge): 1.29x
+Par Bin     : 0.00198 s | p90: 0.00204 s | Speedup (vs SeqBin)  : 1.15x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 4 | Schedule: static
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00146 s | p90: 0.00150 s
+Seq Bin     : 0.00242 s | p90: 0.00247 s
+Par Merge   : 0.00087 s | p90: 0.00090 s | Speedup (vs SeqMerge): 1.67x
+Par Bin     : 0.00165 s | p90: 0.00169 s | Speedup (vs SeqBin)  : 1.47x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 8 | Schedule: static
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00150 s | p90: 0.00150 s
+Seq Bin     : 0.00247 s | p90: 0.00248 s
+Par Merge   : 0.00061 s | p90: 0.00061 s | Speedup (vs SeqMerge): 2.47x
+Par Bin     : 0.00117 s | p90: 0.00118 s | Speedup (vs SeqBin)  : 2.10x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 16 | Schedule: static
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00169 s | p90: 0.00171 s
+Seq Bin     : 0.00278 s | p90: 0.00281 s
+Par Merge   : 0.00040 s | p90: 0.00041 s | Speedup (vs SeqMerge): 4.22x
+Par Bin     : 0.00078 s | p90: 0.00081 s | Speedup (vs SeqBin)  : 3.55x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 32 | Schedule: static
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00171 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00281 s
+Par Merge   : 0.00024 s | p90: 0.00024 s | Speedup (vs SeqMerge): 7.16x
+Par Bin     : 0.00047 s | p90: 0.00047 s | Speedup (vs SeqBin)  : 6.00x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 64 | Schedule: static
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00281 s
+Par Merge   : 0.00015 s | p90: 0.00015 s | Speedup (vs SeqMerge): 11.59x
+Par Bin     : 0.00027 s | p90: 0.00027 s | Speedup (vs SeqBin)  : 10.29x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 1 | Schedule: dynamic,1
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00138 s
+Seq Bin     : 0.00226 s | p90: 0.00227 s
+Par Merge   : 0.00131 s | p90: 0.00131 s | Speedup (vs SeqMerge): 1.05x
+Par Bin     : 0.00226 s | p90: 0.00227 s | Speedup (vs SeqBin)  : 1.00x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 2 | Schedule: dynamic,1
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00146 s
+Seq Bin     : 0.00228 s | p90: 0.00239 s
+Par Merge   : 0.00083 s | p90: 0.00085 s | Speedup (vs SeqMerge): 1.66x
+Par Bin     : 0.00133 s | p90: 0.00133 s | Speedup (vs SeqBin)  : 1.72x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 4 | Schedule: dynamic,1
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00146 s | p90: 0.00150 s
+Seq Bin     : 0.00241 s | p90: 0.00246 s
+Par Merge   : 0.00059 s | p90: 0.00061 s | Speedup (vs SeqMerge): 2.47x
+Par Bin     : 0.00083 s | p90: 0.00084 s | Speedup (vs SeqBin)  : 2.92x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 8 | Schedule: dynamic,1
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00150 s | p90: 0.00150 s
+Seq Bin     : 0.00246 s | p90: 0.00247 s
+Par Merge   : 0.00048 s | p90: 0.00048 s | Speedup (vs SeqMerge): 3.11x
+Par Bin     : 0.00058 s | p90: 0.00058 s | Speedup (vs SeqBin)  : 4.24x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 16 | Schedule: dynamic,1
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00168 s | p90: 0.00171 s
+Seq Bin     : 0.00272 s | p90: 0.00278 s
+Par Merge   : 0.00049 s | p90: 0.00049 s | Speedup (vs SeqMerge): 3.43x
+Par Bin     : 0.00053 s | p90: 0.00055 s | Speedup (vs SeqBin)  : 5.14x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 32 | Schedule: dynamic,1
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00281 s
+Par Merge   : 0.00061 s | p90: 0.00062 s | Speedup (vs SeqMerge): 2.80x
+Par Bin     : 0.00063 s | p90: 0.00063 s | Speedup (vs SeqBin)  : 4.44x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 64 | Schedule: dynamic,1
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00279 s | p90: 0.00280 s
+Par Merge   : 0.00070 s | p90: 0.00071 s | Speedup (vs SeqMerge): 2.42x
+Par Bin     : 0.00072 s | p90: 0.00073 s | Speedup (vs SeqBin)  : 3.86x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 1 | Schedule: dynamic,2
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00141 s
+Seq Bin     : 0.00226 s | p90: 0.00227 s
+Par Merge   : 0.00127 s | p90: 0.00127 s | Speedup (vs SeqMerge): 1.09x
+Par Bin     : 0.00224 s | p90: 0.00225 s | Speedup (vs SeqBin)  : 1.01x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 2 | Schedule: dynamic,2
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00145 s | p90: 0.00147 s
+Seq Bin     : 0.00231 s | p90: 0.00239 s
+Par Merge   : 0.00075 s | p90: 0.00077 s | Speedup (vs SeqMerge): 1.94x
+Par Bin     : 0.00125 s | p90: 0.00129 s | Speedup (vs SeqBin)  : 1.85x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 4 | Schedule: dynamic,2
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00150 s | p90: 0.00151 s
+Seq Bin     : 0.00246 s | p90: 0.00247 s
+Par Merge   : 0.00046 s | p90: 0.00047 s | Speedup (vs SeqMerge): 3.26x
+Par Bin     : 0.00072 s | p90: 0.00073 s | Speedup (vs SeqBin)  : 3.41x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 8 | Schedule: dynamic,2
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00150 s | p90: 0.00151 s
+Seq Bin     : 0.00246 s | p90: 0.00247 s
+Par Merge   : 0.00032 s | p90: 0.00032 s | Speedup (vs SeqMerge): 4.72x
+Par Bin     : 0.00044 s | p90: 0.00044 s | Speedup (vs SeqBin)  : 5.64x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 16 | Schedule: dynamic,2
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00168 s | p90: 0.00171 s
+Seq Bin     : 0.00274 s | p90: 0.00277 s
+Par Merge   : 0.00028 s | p90: 0.00029 s | Speedup (vs SeqMerge): 6.01x
+Par Bin     : 0.00033 s | p90: 0.00033 s | Speedup (vs SeqBin)  : 8.36x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 32 | Schedule: dynamic,2
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00280 s
+Par Merge   : 0.00034 s | p90: 0.00034 s | Speedup (vs SeqMerge): 5.08x
+Par Bin     : 0.00034 s | p90: 0.00035 s | Speedup (vs SeqBin)  : 8.11x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 64 | Schedule: dynamic,2
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00280 s
+Par Merge   : 0.00040 s | p90: 0.00040 s | Speedup (vs SeqMerge): 4.29x
+Par Bin     : 0.00039 s | p90: 0.00040 s | Speedup (vs SeqBin)  : 7.11x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 1 | Schedule: dynamic,8
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00138 s
+Seq Bin     : 0.00226 s | p90: 0.00227 s
+Par Merge   : 0.00122 s | p90: 0.00122 s | Speedup (vs SeqMerge): 1.13x
+Par Bin     : 0.00219 s | p90: 0.00221 s | Speedup (vs SeqBin)  : 1.03x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 2 | Schedule: dynamic,8
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00139 s | p90: 0.00144 s
+Seq Bin     : 0.00232 s | p90: 0.00237 s
+Par Merge   : 0.00065 s | p90: 0.00069 s | Speedup (vs SeqMerge): 2.13x
+Par Bin     : 0.00115 s | p90: 0.00121 s | Speedup (vs SeqBin)  : 2.02x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 4 | Schedule: dynamic,8
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00147 s | p90: 0.00150 s
+Seq Bin     : 0.00242 s | p90: 0.00246 s
+Par Merge   : 0.00035 s | p90: 0.00036 s | Speedup (vs SeqMerge): 4.19x
+Par Bin     : 0.00062 s | p90: 0.00065 s | Speedup (vs SeqBin)  : 3.88x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 8 | Schedule: dynamic,8
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00150 s | p90: 0.00150 s
+Seq Bin     : 0.00246 s | p90: 0.00247 s
+Par Merge   : 0.00019 s | p90: 0.00019 s | Speedup (vs SeqMerge): 7.71x
+Par Bin     : 0.00033 s | p90: 0.00033 s | Speedup (vs SeqBin)  : 7.41x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 16 | Schedule: dynamic,8
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00165 s | p90: 0.00171 s
+Seq Bin     : 0.00271 s | p90: 0.00277 s
+Par Merge   : 0.00013 s | p90: 0.00013 s | Speedup (vs SeqMerge): 12.79x
+Par Bin     : 0.00020 s | p90: 0.00021 s | Speedup (vs SeqBin)  : 13.63x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 32 | Schedule: dynamic,8
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00171 s | p90: 0.00171 s
+Seq Bin     : 0.00279 s | p90: 0.00280 s
+Par Merge   : 0.00013 s | p90: 0.00013 s | Speedup (vs SeqMerge): 13.37x
+Par Bin     : 0.00015 s | p90: 0.00015 s | Speedup (vs SeqBin)  : 18.62x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 64 | Schedule: dynamic,8
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00281 s
+Par Merge   : 0.00014 s | p90: 0.00015 s | Speedup (vs SeqMerge): 11.92x
+Par Bin     : 0.00014 s | p90: 0.00015 s | Speedup (vs SeqBin)  : 19.34x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 1 | Schedule: dynamic,64
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00138 s
+Seq Bin     : 0.00227 s | p90: 0.00227 s
+Par Merge   : 0.00120 s | p90: 0.00120 s | Speedup (vs SeqMerge): 1.15x
+Par Bin     : 0.00217 s | p90: 0.00218 s | Speedup (vs SeqBin)  : 1.04x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 2 | Schedule: dynamic,64
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00145 s
+Seq Bin     : 0.00228 s | p90: 0.00235 s
+Par Merge   : 0.00061 s | p90: 0.00064 s | Speedup (vs SeqMerge): 2.27x
+Par Bin     : 0.00111 s | p90: 0.00117 s | Speedup (vs SeqBin)  : 2.06x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 4 | Schedule: dynamic,64
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00149 s | p90: 0.00150 s
+Seq Bin     : 0.00243 s | p90: 0.00245 s
+Par Merge   : 0.00032 s | p90: 0.00033 s | Speedup (vs SeqMerge): 4.61x
+Par Bin     : 0.00061 s | p90: 0.00061 s | Speedup (vs SeqBin)  : 3.99x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 8 | Schedule: dynamic,64
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00150 s | p90: 0.00150 s
+Seq Bin     : 0.00246 s | p90: 0.00247 s
+Par Merge   : 0.00017 s | p90: 0.00017 s | Speedup (vs SeqMerge): 8.84x
+Par Bin     : 0.00031 s | p90: 0.00032 s | Speedup (vs SeqBin)  : 7.83x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 16 | Schedule: dynamic,64
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00167 s | p90: 0.00170 s
+Seq Bin     : 0.00275 s | p90: 0.00278 s
+Par Merge   : 0.00010 s | p90: 0.00010 s | Speedup (vs SeqMerge): 16.90x
+Par Bin     : 0.00018 s | p90: 0.00019 s | Speedup (vs SeqBin)  : 15.11x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 32 | Schedule: dynamic,64
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00280 s
+Par Merge   : 0.00008 s | p90: 0.00008 s | Speedup (vs SeqMerge): 22.09x
+Par Bin     : 0.00015 s | p90: 0.00015 s | Speedup (vs SeqBin)  : 19.04x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 64 | Schedule: dynamic,64
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00281 s
+Par Merge   : 0.00008 s | p90: 0.00009 s | Speedup (vs SeqMerge): 20.14x
+Par Bin     : 0.00016 s | p90: 0.00016 s | Speedup (vs SeqBin)  : 18.03x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 1 | Schedule: guided
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00138 s
+Seq Bin     : 0.00226 s | p90: 0.00226 s
+Par Merge   : 0.00119 s | p90: 0.00125 s | Speedup (vs SeqMerge): 1.16x
+Par Bin     : 0.00217 s | p90: 0.00217 s | Speedup (vs SeqBin)  : 1.04x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 2 | Schedule: guided
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00138 s | p90: 0.00141 s
+Seq Bin     : 0.00226 s | p90: 0.00232 s
+Par Merge   : 0.00106 s | p90: 0.00109 s | Speedup (vs SeqMerge): 1.31x
+Par Bin     : 0.00202 s | p90: 0.00206 s | Speedup (vs SeqBin)  : 1.12x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 4 | Schedule: guided
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00146 s | p90: 0.00150 s
+Seq Bin     : 0.00240 s | p90: 0.00244 s
+Par Merge   : 0.00087 s | p90: 0.00087 s | Speedup (vs SeqMerge): 1.69x
+Par Bin     : 0.00164 s | p90: 0.00169 s | Speedup (vs SeqBin)  : 1.46x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 8 | Schedule: guided
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00150 s | p90: 0.00150 s
+Seq Bin     : 0.00246 s | p90: 0.00247 s
+Par Merge   : 0.00061 s | p90: 0.00061 s | Speedup (vs SeqMerge): 2.47x
+Par Bin     : 0.00117 s | p90: 0.00118 s | Speedup (vs SeqBin)  : 2.10x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 16 | Schedule: guided
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00166 s | p90: 0.00170 s
+Seq Bin     : 0.00273 s | p90: 0.00278 s
+Par Merge   : 0.00039 s | p90: 0.00040 s | Speedup (vs SeqMerge): 4.20x
+Par Bin     : 0.00078 s | p90: 0.00079 s | Speedup (vs SeqBin)  : 3.50x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 32 | Schedule: guided
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00280 s
+Par Merge   : 0.00023 s | p90: 0.00024 s | Speedup (vs SeqMerge): 7.28x
+Par Bin     : 0.00046 s | p90: 0.00047 s | Speedup (vs SeqBin)  : 6.12x
+Running: ../datasets/p2p-Gnutella04_converted.txt | Threads: 64 | Schedule: guided
+Dataset: ../datasets/p2p-Gnutella04_converted.txt | V = 10876 | E (CSR) = 39994 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 934
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.00170 s | p90: 0.00171 s
+Seq Bin     : 0.00280 s | p90: 0.00282 s
+Par Merge   : 0.00016 s | p90: 0.00017 s | Speedup (vs SeqMerge): 10.53x
+Par Bin     : 0.00027 s | p90: 0.00028 s | Speedup (vs SeqBin)  : 10.45x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 1 | Schedule: static
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12861 s | p90: 0.12872 s
+Seq Bin     : 0.11624 s | p90: 0.11637 s
+Par Merge   : 0.07366 s | p90: 0.07510 s | Speedup (vs SeqMerge): 1.75x
+Par Bin     : 0.11826 s | p90: 0.11837 s | Speedup (vs SeqBin)  : 0.98x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 2 | Schedule: static
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12856 s | p90: 0.12900 s
+Seq Bin     : 0.11633 s | p90: 0.11673 s
+Par Merge   : 0.04811 s | p90: 0.05032 s | Speedup (vs SeqMerge): 2.67x
+Par Bin     : 0.07150 s | p90: 0.07154 s | Speedup (vs SeqBin)  : 1.63x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 4 | Schedule: static
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12925 s | p90: 0.12992 s
+Seq Bin     : 0.11631 s | p90: 0.11645 s
+Par Merge   : 0.03532 s | p90: 0.03718 s | Speedup (vs SeqMerge): 3.66x
+Par Bin     : 0.05056 s | p90: 0.05063 s | Speedup (vs SeqBin)  : 2.30x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 8 | Schedule: static
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12964 s | p90: 0.12978 s
+Seq Bin     : 0.11627 s | p90: 0.11645 s
+Par Merge   : 0.03143 s | p90: 0.03362 s | Speedup (vs SeqMerge): 4.13x
+Par Bin     : 0.04148 s | p90: 0.04156 s | Speedup (vs SeqBin)  : 2.80x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 16 | Schedule: static
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13119 s | p90: 0.13148 s
+Seq Bin     : 0.11630 s | p90: 0.11699 s
+Par Merge   : 0.02564 s | p90: 0.02636 s | Speedup (vs SeqMerge): 5.12x
+Par Bin     : 0.03908 s | p90: 0.03910 s | Speedup (vs SeqBin)  : 2.98x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 32 | Schedule: static
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13160 s | p90: 0.13190 s
+Seq Bin     : 0.11623 s | p90: 0.11643 s
+Par Merge   : 0.01585 s | p90: 0.01745 s | Speedup (vs SeqMerge): 8.30x
+Par Bin     : 0.02966 s | p90: 0.02970 s | Speedup (vs SeqBin)  : 3.92x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 64 | Schedule: static
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13208 s | p90: 0.13237 s
+Seq Bin     : 0.11627 s | p90: 0.11656 s
+Par Merge   : 0.01313 s | p90: 0.01343 s | Speedup (vs SeqMerge): 10.06x
+Par Bin     : 0.02854 s | p90: 0.02861 s | Speedup (vs SeqBin)  : 4.07x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 1 | Schedule: dynamic,1
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12859 s | p90: 0.12873 s
+Seq Bin     : 0.11624 s | p90: 0.11693 s
+Par Merge   : 0.07808 s | p90: 0.08536 s | Speedup (vs SeqMerge): 1.65x
+Par Bin     : 0.12125 s | p90: 0.12137 s | Speedup (vs SeqBin)  : 0.96x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 2 | Schedule: dynamic,1
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12868 s | p90: 0.12873 s
+Seq Bin     : 0.11629 s | p90: 0.11712 s
+Par Merge   : 0.04198 s | p90: 0.04296 s | Speedup (vs SeqMerge): 3.07x
+Par Bin     : 0.06419 s | p90: 0.06473 s | Speedup (vs SeqBin)  : 1.81x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 4 | Schedule: dynamic,1
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12923 s | p90: 0.12931 s
+Seq Bin     : 0.11620 s | p90: 0.11635 s
+Par Merge   : 0.02459 s | p90: 0.02490 s | Speedup (vs SeqMerge): 5.25x
+Par Bin     : 0.03744 s | p90: 0.03758 s | Speedup (vs SeqBin)  : 3.10x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 8 | Schedule: dynamic,1
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12971 s | p90: 0.12984 s
+Seq Bin     : 0.11629 s | p90: 0.11647 s
+Par Merge   : 0.01511 s | p90: 0.01553 s | Speedup (vs SeqMerge): 8.59x
+Par Bin     : 0.02235 s | p90: 0.02237 s | Speedup (vs SeqBin)  : 5.20x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 16 | Schedule: dynamic,1
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13100 s | p90: 0.13129 s
+Seq Bin     : 0.11624 s | p90: 0.11653 s
+Par Merge   : 0.01310 s | p90: 0.01381 s | Speedup (vs SeqMerge): 10.00x
+Par Bin     : 0.01718 s | p90: 0.01734 s | Speedup (vs SeqBin)  : 6.77x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 32 | Schedule: dynamic,1
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13122 s | p90: 0.13168 s
+Seq Bin     : 0.11631 s | p90: 0.11635 s
+Par Merge   : 0.01568 s | p90: 0.01580 s | Speedup (vs SeqMerge): 8.37x
+Par Bin     : 0.01738 s | p90: 0.01740 s | Speedup (vs SeqBin)  : 6.69x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 64 | Schedule: dynamic,1
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13125 s | p90: 0.13167 s
+Seq Bin     : 0.11632 s | p90: 0.11672 s
+Par Merge   : 0.01755 s | p90: 0.01762 s | Speedup (vs SeqMerge): 7.48x
+Par Bin     : 0.01828 s | p90: 0.01831 s | Speedup (vs SeqBin)  : 6.36x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 1 | Schedule: dynamic,2
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12862 s | p90: 0.12870 s
+Seq Bin     : 0.11628 s | p90: 0.11669 s
+Par Merge   : 0.07577 s | p90: 0.07891 s | Speedup (vs SeqMerge): 1.70x
+Par Bin     : 0.12015 s | p90: 0.12028 s | Speedup (vs SeqBin)  : 0.97x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 2 | Schedule: dynamic,2
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12874 s | p90: 0.12881 s
+Seq Bin     : 0.11626 s | p90: 0.11659 s
+Par Merge   : 0.04138 s | p90: 0.04166 s | Speedup (vs SeqMerge): 3.11x
+Par Bin     : 0.06228 s | p90: 0.06247 s | Speedup (vs SeqBin)  : 1.87x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 4 | Schedule: dynamic,2
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12887 s | p90: 0.12941 s
+Seq Bin     : 0.11633 s | p90: 0.11667 s
+Par Merge   : 0.02191 s | p90: 0.02248 s | Speedup (vs SeqMerge): 5.88x
+Par Bin     : 0.03424 s | p90: 0.03431 s | Speedup (vs SeqBin)  : 3.40x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 8 | Schedule: dynamic,2
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12974 s | p90: 0.12983 s
+Seq Bin     : 0.11628 s | p90: 0.11635 s
+Par Merge   : 0.01284 s | p90: 0.01311 s | Speedup (vs SeqMerge): 10.11x
+Par Bin     : 0.01933 s | p90: 0.01938 s | Speedup (vs SeqBin)  : 6.02x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 16 | Schedule: dynamic,2
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13100 s | p90: 0.13160 s
+Seq Bin     : 0.11618 s | p90: 0.11638 s
+Par Merge   : 0.00983 s | p90: 0.00997 s | Speedup (vs SeqMerge): 13.33x
+Par Bin     : 0.01280 s | p90: 0.01284 s | Speedup (vs SeqBin)  : 9.08x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 32 | Schedule: dynamic,2
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13101 s | p90: 0.13219 s
+Seq Bin     : 0.11626 s | p90: 0.11636 s
+Par Merge   : 0.00990 s | p90: 0.01064 s | Speedup (vs SeqMerge): 13.24x
+Par Bin     : 0.01079 s | p90: 0.01082 s | Speedup (vs SeqBin)  : 10.77x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 64 | Schedule: dynamic,2
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13152 s | p90: 0.13169 s
+Seq Bin     : 0.11632 s | p90: 0.11642 s
+Par Merge   : 0.01037 s | p90: 0.01114 s | Speedup (vs SeqMerge): 12.68x
+Par Bin     : 0.01035 s | p90: 0.01036 s | Speedup (vs SeqBin)  : 11.24x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 1 | Schedule: dynamic,8
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12855 s | p90: 0.12858 s
+Seq Bin     : 0.11620 s | p90: 0.11641 s
+Par Merge   : 0.07418 s | p90: 0.07427 s | Speedup (vs SeqMerge): 1.73x
+Par Bin     : 0.11896 s | p90: 0.11908 s | Speedup (vs SeqBin)  : 0.98x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 2 | Schedule: dynamic,8
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12855 s | p90: 0.12874 s
+Seq Bin     : 0.11623 s | p90: 0.11645 s
+Par Merge   : 0.03845 s | p90: 0.03906 s | Speedup (vs SeqMerge): 3.34x
+Par Bin     : 0.06052 s | p90: 0.06065 s | Speedup (vs SeqBin)  : 1.92x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 4 | Schedule: dynamic,8
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12900 s | p90: 0.12939 s
+Seq Bin     : 0.11625 s | p90: 0.11662 s
+Par Merge   : 0.02087 s | p90: 0.02158 s | Speedup (vs SeqMerge): 6.18x
+Par Bin     : 0.03239 s | p90: 0.03249 s | Speedup (vs SeqBin)  : 3.59x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 8 | Schedule: dynamic,8
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12967 s | p90: 0.12980 s
+Seq Bin     : 0.11626 s | p90: 0.11636 s
+Par Merge   : 0.01167 s | p90: 0.01282 s | Speedup (vs SeqMerge): 11.11x
+Par Bin     : 0.01700 s | p90: 0.01701 s | Speedup (vs SeqBin)  : 6.84x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 16 | Schedule: dynamic,8
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13099 s | p90: 0.13215 s
+Seq Bin     : 0.11637 s | p90: 0.11727 s
+Par Merge   : 0.00970 s | p90: 0.00979 s | Speedup (vs SeqMerge): 13.51x
+Par Bin     : 0.00978 s | p90: 0.00992 s | Speedup (vs SeqBin)  : 11.90x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 32 | Schedule: dynamic,8
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13135 s | p90: 0.13198 s
+Seq Bin     : 0.11627 s | p90: 0.11631 s
+Par Merge   : 0.00980 s | p90: 0.01082 s | Speedup (vs SeqMerge): 13.40x
+Par Bin     : 0.00741 s | p90: 0.00763 s | Speedup (vs SeqBin)  : 15.70x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 64 | Schedule: dynamic,8
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13155 s | p90: 0.13175 s
+Seq Bin     : 0.11619 s | p90: 0.11634 s
+Par Merge   : 0.00975 s | p90: 0.01005 s | Speedup (vs SeqMerge): 13.50x
+Par Bin     : 0.00745 s | p90: 0.00747 s | Speedup (vs SeqBin)  : 15.59x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 1 | Schedule: dynamic,64
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12852 s | p90: 0.12867 s
+Seq Bin     : 0.11622 s | p90: 0.11629 s
+Par Merge   : 0.07375 s | p90: 0.07598 s | Speedup (vs SeqMerge): 1.74x
+Par Bin     : 0.11845 s | p90: 0.11872 s | Speedup (vs SeqBin)  : 0.98x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 2 | Schedule: dynamic,64
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12865 s | p90: 0.12911 s
+Seq Bin     : 0.11633 s | p90: 0.11644 s
+Par Merge   : 0.03823 s | p90: 0.03919 s | Speedup (vs SeqMerge): 3.37x
+Par Bin     : 0.05981 s | p90: 0.06002 s | Speedup (vs SeqBin)  : 1.94x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 4 | Schedule: dynamic,64
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12919 s | p90: 0.12932 s
+Seq Bin     : 0.11623 s | p90: 0.11634 s
+Par Merge   : 0.02065 s | p90: 0.02146 s | Speedup (vs SeqMerge): 6.26x
+Par Bin     : 0.03199 s | p90: 0.03204 s | Speedup (vs SeqBin)  : 3.63x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 8 | Schedule: dynamic,64
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12972 s | p90: 0.12979 s
+Seq Bin     : 0.11627 s | p90: 0.11639 s
+Par Merge   : 0.01131 s | p90: 0.01151 s | Speedup (vs SeqMerge): 11.47x
+Par Bin     : 0.01749 s | p90: 0.01750 s | Speedup (vs SeqBin)  : 6.65x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 16 | Schedule: dynamic,64
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13078 s | p90: 0.13164 s
+Seq Bin     : 0.11632 s | p90: 0.11730 s
+Par Merge   : 0.00967 s | p90: 0.00997 s | Speedup (vs SeqMerge): 13.53x
+Par Bin     : 0.01133 s | p90: 0.01143 s | Speedup (vs SeqBin)  : 10.27x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 32 | Schedule: dynamic,64
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13107 s | p90: 0.13159 s
+Seq Bin     : 0.11628 s | p90: 0.11651 s
+Par Merge   : 0.00963 s | p90: 0.00977 s | Speedup (vs SeqMerge): 13.61x
+Par Bin     : 0.00750 s | p90: 0.00754 s | Speedup (vs SeqBin)  : 15.50x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 64 | Schedule: dynamic,64
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13155 s | p90: 0.13177 s
+Seq Bin     : 0.11637 s | p90: 0.11663 s
+Par Merge   : 0.00967 s | p90: 0.01004 s | Speedup (vs SeqMerge): 13.60x
+Par Bin     : 0.00734 s | p90: 0.00738 s | Speedup (vs SeqBin)  : 15.84x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 1 | Schedule: guided
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12863 s | p90: 0.12873 s
+Seq Bin     : 0.11630 s | p90: 0.11641 s
+Par Merge   : 0.07357 s | p90: 0.07360 s | Speedup (vs SeqMerge): 1.75x
+Par Bin     : 0.11831 s | p90: 0.11835 s | Speedup (vs SeqBin)  : 0.98x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 2 | Schedule: guided
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12868 s | p90: 0.12890 s
+Seq Bin     : 0.11631 s | p90: 0.11647 s
+Par Merge   : 0.04838 s | p90: 0.05206 s | Speedup (vs SeqMerge): 2.66x
+Par Bin     : 0.06769 s | p90: 0.06780 s | Speedup (vs SeqBin)  : 1.72x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 4 | Schedule: guided
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12919 s | p90: 0.12989 s
+Seq Bin     : 0.11627 s | p90: 0.11658 s
+Par Merge   : 0.03566 s | p90: 0.03724 s | Speedup (vs SeqMerge): 3.62x
+Par Bin     : 0.04636 s | p90: 0.04640 s | Speedup (vs SeqBin)  : 2.51x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 8 | Schedule: guided
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.12970 s | p90: 0.12987 s
+Seq Bin     : 0.11623 s | p90: 0.11637 s
+Par Merge   : 0.03123 s | p90: 0.03165 s | Speedup (vs SeqMerge): 4.15x
+Par Bin     : 0.03750 s | p90: 0.03763 s | Speedup (vs SeqBin)  : 3.10x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 16 | Schedule: guided
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13094 s | p90: 0.13116 s
+Seq Bin     : 0.11622 s | p90: 0.11633 s
+Par Merge   : 0.02566 s | p90: 0.02693 s | Speedup (vs SeqMerge): 5.10x
+Par Bin     : 0.03126 s | p90: 0.03134 s | Speedup (vs SeqBin)  : 3.72x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 32 | Schedule: guided
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13138 s | p90: 0.13159 s
+Seq Bin     : 0.11629 s | p90: 0.11633 s
+Par Merge   : 0.01582 s | p90: 0.01623 s | Speedup (vs SeqMerge): 8.31x
+Par Bin     : 0.01688 s | p90: 0.01692 s | Speedup (vs SeqBin)  : 6.89x
+Running: ../datasets/web-NotreDame_modif.txt | Threads: 64 | Schedule: guided
+Dataset: ../datasets/web-NotreDame_modif.txt | V = 325729 | E (CSR) = 1090108 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 8910005
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 0.13146 s | p90: 0.13307 s
+Seq Bin     : 0.11631 s | p90: 0.11639 s
+Par Merge   : 0.01278 s | p90: 0.01352 s | Speedup (vs SeqMerge): 10.29x
+Par Bin     : 0.01273 s | p90: 0.01277 s | Speedup (vs SeqBin)  : 9.13x
+Running: ../datasets/com-lj.txt | Threads: 1 | Schedule: static
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45204 s | p90: 10.45517 s
+Seq Bin     : 26.45494 s | p90: 26.45668 s
+Par Merge   : 8.80722 s | p90: 8.82988 s | Speedup (vs SeqMerge): 1.19x
+Par Bin     : 24.71631 s | p90: 24.72258 s | Speedup (vs SeqBin)  : 1.07x
+Running: ../datasets/com-lj.txt | Threads: 2 | Schedule: static
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45931 s | p90: 10.46299 s
+Seq Bin     : 26.46219 s | p90: 26.46792 s
+Par Merge   : 8.68330 s | p90: 8.71189 s | Speedup (vs SeqMerge): 1.20x
+Par Bin     : 24.12891 s | p90: 24.13331 s | Speedup (vs SeqBin)  : 1.10x
+Running: ../datasets/com-lj.txt | Threads: 4 | Schedule: static
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45001 s | p90: 10.45444 s
+Seq Bin     : 26.45243 s | p90: 26.45839 s
+Par Merge   : 8.15212 s | p90: 8.15953 s | Speedup (vs SeqMerge): 1.28x
+Par Bin     : 22.47845 s | p90: 22.48455 s | Speedup (vs SeqBin)  : 1.18x
+Running: ../datasets/com-lj.txt | Threads: 8 | Schedule: static
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45453 s | p90: 10.46156 s
+Seq Bin     : 26.45289 s | p90: 26.45964 s
+Par Merge   : 7.20992 s | p90: 7.21594 s | Speedup (vs SeqMerge): 1.45x
+Par Bin     : 20.33085 s | p90: 20.33847 s | Speedup (vs SeqBin)  : 1.30x
+Running: ../datasets/com-lj.txt | Threads: 16 | Schedule: static
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45465 s | p90: 10.46172 s
+Seq Bin     : 26.45987 s | p90: 26.46516 s
+Par Merge   : 5.47744 s | p90: 5.48048 s | Speedup (vs SeqMerge): 1.91x
+Par Bin     : 16.10046 s | p90: 16.10367 s | Speedup (vs SeqBin)  : 1.64x
+Running: ../datasets/com-lj.txt | Threads: 32 | Schedule: static
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45459 s | p90: 10.46313 s
+Seq Bin     : 26.45137 s | p90: 26.45730 s
+Par Merge   : 4.85921 s | p90: 4.86569 s | Speedup (vs SeqMerge): 2.15x
+Par Bin     : 14.57774 s | p90: 14.58597 s | Speedup (vs SeqBin)  : 1.81x
+Running: ../datasets/com-lj.txt | Threads: 64 | Schedule: static
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.46183 s | p90: 10.46879 s
+Seq Bin     : 26.45996 s | p90: 26.46405 s
+Par Merge   : 3.74059 s | p90: 3.74747 s | Speedup (vs SeqMerge): 2.80x
+Par Bin     : 11.42712 s | p90: 11.43260 s | Speedup (vs SeqBin)  : 2.32x
+Running: ../datasets/com-lj.txt | Threads: 1 | Schedule: dynamic,1
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44689 s | p90: 10.45439 s
+Seq Bin     : 26.45129 s | p90: 26.45801 s
+Par Merge   : 8.91026 s | p90: 8.94390 s | Speedup (vs SeqMerge): 1.17x
+Par Bin     : 24.79503 s | p90: 24.79676 s | Speedup (vs SeqBin)  : 1.07x
+Running: ../datasets/com-lj.txt | Threads: 2 | Schedule: dynamic,1
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45208 s | p90: 10.45634 s
+Seq Bin     : 26.45207 s | p90: 26.45951 s
+Par Merge   : 4.55352 s | p90: 4.56819 s | Speedup (vs SeqMerge): 2.30x
+Par Bin     : 12.64519 s | p90: 12.71022 s | Speedup (vs SeqBin)  : 2.09x
+Running: ../datasets/com-lj.txt | Threads: 4 | Schedule: dynamic,1
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44893 s | p90: 10.45485 s
+Seq Bin     : 26.45041 s | p90: 26.45325 s
+Par Merge   : 2.43308 s | p90: 2.43622 s | Speedup (vs SeqMerge): 4.29x
+Par Bin     : 6.66765 s | p90: 6.69442 s | Speedup (vs SeqBin)  : 3.97x
+Running: ../datasets/com-lj.txt | Threads: 8 | Schedule: dynamic,1
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44769 s | p90: 10.45521 s
+Seq Bin     : 26.45211 s | p90: 26.45587 s
+Par Merge   : 1.29306 s | p90: 1.29413 s | Speedup (vs SeqMerge): 8.08x
+Par Bin     : 3.45162 s | p90: 3.45414 s | Speedup (vs SeqBin)  : 7.66x
+Running: ../datasets/com-lj.txt | Threads: 16 | Schedule: dynamic,1
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45795 s | p90: 10.46083 s
+Seq Bin     : 26.45574 s | p90: 26.46616 s
+Par Merge   : 0.76024 s | p90: 0.76184 s | Speedup (vs SeqMerge): 13.76x
+Par Bin     : 1.94144 s | p90: 1.94538 s | Speedup (vs SeqBin)  : 13.63x
+Running: ../datasets/com-lj.txt | Threads: 32 | Schedule: dynamic,1
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44425 s | p90: 10.49821 s
+Seq Bin     : 26.39744 s | p90: 26.42906 s
+Par Merge   : 0.50314 s | p90: 0.50422 s | Speedup (vs SeqMerge): 20.76x
+Par Bin     : 1.08305 s | p90: 1.08315 s | Speedup (vs SeqBin)  : 24.37x
+Running: ../datasets/com-lj.txt | Threads: 64 | Schedule: dynamic,1
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.42850 s | p90: 10.43327 s
+Seq Bin     : 26.38605 s | p90: 26.40269 s
+Par Merge   : 0.41943 s | p90: 0.41977 s | Speedup (vs SeqMerge): 24.86x
+Par Bin     : 0.66234 s | p90: 0.66243 s | Speedup (vs SeqBin)  : 39.84x
+Running: ../datasets/com-lj.txt | Threads: 1 | Schedule: dynamic,2
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44268 s | p90: 10.45384 s
+Seq Bin     : 26.44798 s | p90: 26.45266 s
+Par Merge   : 8.86946 s | p90: 8.87972 s | Speedup (vs SeqMerge): 1.18x
+Par Bin     : 24.75982 s | p90: 24.76599 s | Speedup (vs SeqBin)  : 1.07x
+Running: ../datasets/com-lj.txt | Threads: 2 | Schedule: dynamic,2
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45697 s | p90: 10.46165 s
+Seq Bin     : 26.45449 s | p90: 26.46121 s
+Par Merge   : 4.51249 s | p90: 4.52276 s | Speedup (vs SeqMerge): 2.32x
+Par Bin     : 12.60234 s | p90: 12.73794 s | Speedup (vs SeqBin)  : 2.10x
+Running: ../datasets/com-lj.txt | Threads: 4 | Schedule: dynamic,2
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45613 s | p90: 10.46255 s
+Seq Bin     : 26.45700 s | p90: 26.46138 s
+Par Merge   : 2.39252 s | p90: 2.39641 s | Speedup (vs SeqMerge): 4.37x
+Par Bin     : 6.63193 s | p90: 6.64460 s | Speedup (vs SeqBin)  : 3.99x
+Running: ../datasets/com-lj.txt | Threads: 8 | Schedule: dynamic,2
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44973 s | p90: 10.46073 s
+Seq Bin     : 26.45090 s | p90: 26.45558 s
+Par Merge   : 1.24539 s | p90: 1.24622 s | Speedup (vs SeqMerge): 8.39x
+Par Bin     : 3.41142 s | p90: 3.41221 s | Speedup (vs SeqBin)  : 7.75x
+Running: ../datasets/com-lj.txt | Threads: 16 | Schedule: dynamic,2
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45349 s | p90: 10.46159 s
+Seq Bin     : 26.45180 s | p90: 26.45862 s
+Par Merge   : 0.69994 s | p90: 0.70101 s | Speedup (vs SeqMerge): 14.93x
+Par Bin     : 1.88876 s | p90: 1.88981 s | Speedup (vs SeqBin)  : 14.00x
+Running: ../datasets/com-lj.txt | Threads: 32 | Schedule: dynamic,2
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.43630 s | p90: 10.55894 s
+Seq Bin     : 26.39255 s | p90: 26.51164 s
+Par Merge   : 0.42764 s | p90: 0.42826 s | Speedup (vs SeqMerge): 24.40x
+Par Bin     : 1.01471 s | p90: 1.01507 s | Speedup (vs SeqBin)  : 26.01x
+Running: ../datasets/com-lj.txt | Threads: 64 | Schedule: dynamic,2
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.48607 s | p90: 10.52857 s
+Seq Bin     : 26.43012 s | p90: 26.45936 s
+Par Merge   : 0.31737 s | p90: 0.32581 s | Speedup (vs SeqMerge): 33.04x
+Par Bin     : 0.56600 s | p90: 0.56734 s | Speedup (vs SeqBin)  : 46.70x
+Running: ../datasets/com-lj.txt | Threads: 1 | Schedule: dynamic,8
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44702 s | p90: 10.45099 s
+Seq Bin     : 26.45043 s | p90: 26.45563 s
+Par Merge   : 8.83445 s | p90: 8.84102 s | Speedup (vs SeqMerge): 1.18x
+Par Bin     : 24.72559 s | p90: 24.72849 s | Speedup (vs SeqBin)  : 1.07x
+Running: ../datasets/com-lj.txt | Threads: 2 | Schedule: dynamic,8
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45348 s | p90: 10.46402 s
+Seq Bin     : 26.45558 s | p90: 26.46166 s
+Par Merge   : 4.46439 s | p90: 4.47611 s | Speedup (vs SeqMerge): 2.34x
+Par Bin     : 12.53682 s | p90: 12.61896 s | Speedup (vs SeqBin)  : 2.11x
+Running: ../datasets/com-lj.txt | Threads: 4 | Schedule: dynamic,8
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44883 s | p90: 10.45546 s
+Seq Bin     : 26.44970 s | p90: 26.45782 s
+Par Merge   : 2.34489 s | p90: 2.35130 s | Speedup (vs SeqMerge): 4.46x
+Par Bin     : 6.59382 s | p90: 6.61850 s | Speedup (vs SeqBin)  : 4.01x
+Running: ../datasets/com-lj.txt | Threads: 8 | Schedule: dynamic,8
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45445 s | p90: 10.45681 s
+Seq Bin     : 26.45420 s | p90: 26.45741 s
+Par Merge   : 1.20327 s | p90: 1.20455 s | Speedup (vs SeqMerge): 8.69x
+Par Bin     : 3.37023 s | p90: 3.37123 s | Speedup (vs SeqBin)  : 7.85x
+Running: ../datasets/com-lj.txt | Threads: 16 | Schedule: dynamic,8
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45424 s | p90: 10.46451 s
+Seq Bin     : 26.44971 s | p90: 26.46027 s
+Par Merge   : 0.65763 s | p90: 0.65819 s | Speedup (vs SeqMerge): 15.90x
+Par Bin     : 1.84848 s | p90: 1.84949 s | Speedup (vs SeqBin)  : 14.31x
+Running: ../datasets/com-lj.txt | Threads: 32 | Schedule: dynamic,8
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44215 s | p90: 10.49729 s
+Seq Bin     : 26.40175 s | p90: 26.44637 s
+Par Merge   : 0.36650 s | p90: 0.36711 s | Speedup (vs SeqMerge): 28.49x
+Par Bin     : 0.95694 s | p90: 0.95738 s | Speedup (vs SeqBin)  : 27.59x
+Running: ../datasets/com-lj.txt | Threads: 64 | Schedule: dynamic,8
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44783 s | p90: 10.57122 s
+Seq Bin     : 26.40601 s | p90: 26.49447 s
+Par Merge   : 0.25452 s | p90: 0.25547 s | Speedup (vs SeqMerge): 41.05x
+Par Bin     : 0.49588 s | p90: 0.49623 s | Speedup (vs SeqBin)  : 53.25x
+Running: ../datasets/com-lj.txt | Threads: 1 | Schedule: dynamic,64
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.41000 s | p90: 10.42022 s
+Seq Bin     : 26.43983 s | p90: 26.45387 s
+Par Merge   : 8.77100 s | p90: 8.78952 s | Speedup (vs SeqMerge): 1.19x
+Par Bin     : 24.69059 s | p90: 24.69940 s | Speedup (vs SeqBin)  : 1.07x
+Running: ../datasets/com-lj.txt | Threads: 2 | Schedule: dynamic,64
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.41325 s | p90: 10.41873 s
+Seq Bin     : 26.43520 s | p90: 26.44394 s
+Par Merge   : 4.43111 s | p90: 4.44662 s | Speedup (vs SeqMerge): 2.35x
+Par Bin     : 12.52567 s | p90: 12.58359 s | Speedup (vs SeqBin)  : 2.11x
+Running: ../datasets/com-lj.txt | Threads: 4 | Schedule: dynamic,64
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.40734 s | p90: 10.41599 s
+Seq Bin     : 26.43040 s | p90: 26.43815 s
+Par Merge   : 2.31858 s | p90: 2.32392 s | Speedup (vs SeqMerge): 4.49x
+Par Bin     : 6.56629 s | p90: 6.59330 s | Speedup (vs SeqBin)  : 4.03x
+Running: ../datasets/com-lj.txt | Threads: 8 | Schedule: dynamic,64
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.43928 s | p90: 10.44887 s
+Seq Bin     : 26.47234 s | p90: 26.48835 s
+Par Merge   : 1.18638 s | p90: 1.18941 s | Speedup (vs SeqMerge): 8.80x
+Par Bin     : 3.35653 s | p90: 3.35679 s | Speedup (vs SeqBin)  : 7.89x
+Running: ../datasets/com-lj.txt | Threads: 16 | Schedule: dynamic,64
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.45044 s | p90: 10.45547 s
+Seq Bin     : 26.46477 s | p90: 26.48682 s
+Par Merge   : 0.65024 s | p90: 0.65240 s | Speedup (vs SeqMerge): 16.07x
+Par Bin     : 1.87349 s | p90: 1.87968 s | Speedup (vs SeqBin)  : 14.13x
+Running: ../datasets/com-lj.txt | Threads: 32 | Schedule: dynamic,64
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.44016 s | p90: 10.44417 s
+Seq Bin     : 26.40863 s | p90: 26.41364 s
+Par Merge   : 0.35703 s | p90: 0.35769 s | Speedup (vs SeqMerge): 29.24x
+Par Bin     : 1.01000 s | p90: 1.01082 s | Speedup (vs SeqBin)  : 26.15x
+Running: ../datasets/com-lj.txt | Threads: 64 | Schedule: dynamic,64
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.51460 s | p90: 10.52116 s
+Seq Bin     : 26.49976 s | p90: 26.50394 s
+Par Merge   : 0.23182 s | p90: 0.23441 s | Speedup (vs SeqMerge): 45.36x
+Par Bin     : 0.55987 s | p90: 0.56103 s | Speedup (vs SeqBin)  : 47.33x
+Running: ../datasets/com-lj.txt | Threads: 1 | Schedule: guided
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 1
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.41825 s | p90: 10.42211 s
+Seq Bin     : 26.44426 s | p90: 26.44909 s
+Par Merge   : 8.76405 s | p90: 8.78650 s | Speedup (vs SeqMerge): 1.19x
+Par Bin     : 24.70468 s | p90: 24.70916 s | Speedup (vs SeqBin)  : 1.07x
+Running: ../datasets/com-lj.txt | Threads: 2 | Schedule: guided
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 2
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.41308 s | p90: 10.41810 s
+Seq Bin     : 26.43725 s | p90: 26.44340 s
+Par Merge   : 8.61858 s | p90: 8.62987 s | Speedup (vs SeqMerge): 1.21x
+Par Bin     : 24.10168 s | p90: 24.11766 s | Speedup (vs SeqBin)  : 1.10x
+Running: ../datasets/com-lj.txt | Threads: 4 | Schedule: guided
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 4
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.42408 s | p90: 10.42722 s
+Seq Bin     : 26.45102 s | p90: 26.45509 s
+Par Merge   : 8.12026 s | p90: 8.12703 s | Speedup (vs SeqMerge): 1.28x
+Par Bin     : 22.47702 s | p90: 22.48061 s | Speedup (vs SeqBin)  : 1.18x
+Running: ../datasets/com-lj.txt | Threads: 8 | Schedule: guided
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 8
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.40496 s | p90: 10.41282 s
+Seq Bin     : 26.43244 s | p90: 26.43808 s
+Par Merge   : 7.16082 s | p90: 7.17050 s | Speedup (vs SeqMerge): 1.45x
+Par Bin     : 20.30523 s | p90: 20.31210 s | Speedup (vs SeqBin)  : 1.30x
+Running: ../datasets/com-lj.txt | Threads: 16 | Schedule: guided
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 16
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.40603 s | p90: 10.41586 s
+Seq Bin     : 26.43510 s | p90: 26.43800 s
+Par Merge   : 5.44634 s | p90: 5.45164 s | Speedup (vs SeqMerge): 1.91x
+Par Bin     : 16.09273 s | p90: 16.09743 s | Speedup (vs SeqBin)  : 1.64x
+Running: ../datasets/com-lj.txt | Threads: 32 | Schedule: guided
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 32
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 10.41200 s | p90: 10.43041 s
+Seq Bin     : 26.40328 s | p90: 26.45327 s
+Par Merge   : 4.81923 s | p90: 4.84099 s | Speedup (vs SeqMerge): 2.16x
+Par Bin     : 14.81974 s | p90: 14.87331 s | Speedup (vs SeqBin)  : 1.78x
+Running: ../datasets/com-lj.txt | Threads: 64 | Schedule: guided
+Dataset: ../datasets/com-lj.txt | V = 3997962 | E (CSR) = 34681189 | Threads = 64
+
+COHERENT RESULTS: tot triangles = 177820130
+
+ --- STATISTICS (Median and 90°percentile) ---
+
+Seq Merge   : 11.20780 s | p90: 11.31447 s
+Seq Bin     : 27.18188 s | p90: 27.25865 s
+Par Merge   : 3.92961 s | p90: 3.94250 s | Speedup (vs SeqMerge): 2.85x
+Par Bin     : 11.54378 s | p90: 11.58609 s | Speedup (vs SeqBin)  : 2.35x
+Benchmark completed! Data saved into raw_timings.csv
+
